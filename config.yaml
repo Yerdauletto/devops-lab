@@ -1,0 +1,10 @@
+db:
+  host: 192.168.56.102
+  name: devops_lab
+  port: 5432
+
+app:
+  port: 8080
+
+logging:
+  path: /var/log/app.log
